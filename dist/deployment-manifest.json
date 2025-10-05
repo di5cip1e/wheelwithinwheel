@@ -1,0 +1,63 @@
+{
+  "timestamp": "2025-10-04T22:14:15.238Z",
+  "version": "1.0.0",
+  "buildHash": "7d81535220e719ed91e6",
+  "files": [
+    {
+      "name": "index.d.ts",
+      "size": 63,
+      "sizeKB": 0
+    },
+    {
+      "name": "index.d.ts.map",
+      "size": 125,
+      "sizeKB": 0
+    },
+    {
+      "name": "index.html",
+      "size": 4906,
+      "sizeKB": 5
+    },
+    {
+      "name": "main.7d81535220e719ed91e6.js",
+      "size": 269032,
+      "sizeKB": 263
+    },
+    {
+      "name": "main.7d81535220e719ed91e6.js.map",
+      "size": 588392,
+      "sizeKB": 575
+    }
+  ],
+  "size": 862518,
+  "checks": {
+    "typeCheck": true,
+    "build": true,
+    "tests": false,
+    "linting": false,
+    "security": true,
+    "performance": false
+  },
+  "deployment": {
+    "instructions": [
+      "1. Upload all files in the dist/ directory to your web server",
+      "2. Ensure the server serves index.html for the root path",
+      "3. Configure proper MIME types for .js, .css, and .html files",
+      "4. Enable gzip compression for better performance",
+      "5. Set appropriate cache headers for static assets"
+    ],
+    "requirements": {
+      "server": "Any static file server (Apache, Nginx, Netlify, Vercel, etc.)",
+      "https": "Recommended for Web Audio API and other modern features",
+      "compression": "Gzip or Brotli compression recommended",
+      "caching": "Cache static assets with versioned filenames"
+    },
+    "testing": [
+      "Open index.html in supported browsers",
+      "Test wheel spinning functionality",
+      "Verify audio playback (requires user interaction)",
+      "Test multiplayer mode with multiple players",
+      "Verify responsive design on mobile devices"
+    ]
+  }
+}

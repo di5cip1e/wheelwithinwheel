@@ -1,0 +1,42 @@
+import { Rule } from '../models/Rule';
+import { RuleEngine } from '../engines/RuleEngine';
+import { Wheel } from '../models';
+export declare class RuleEditor {
+    private container;
+    private ruleEngine;
+    private wheels;
+    private currentRule;
+    private onRuleChange?;
+    private onRuleDelete?;
+    constructor(container: HTMLElement, ruleEngine: RuleEngine, wheels: Wheel[]);
+    setOnRuleChange(callback: (rule: Rule) => void): void;
+    setOnRuleDelete(callback: (ruleId: string) => void): void;
+    loadRule(rule: Rule): void;
+    createNewRule(): void;
+    private render;
+    private renderRulesList;
+    private renderRuleForm;
+    private renderConditions;
+    private renderConditionOperator;
+    private renderConditionDetails;
+    private renderWedgeCondition;
+    private renderCombinationCondition;
+    private renderScoreCondition;
+    private renderConsecutiveCondition;
+    private renderWedgeOptions;
+    private getConditionTypeLabel;
+    private attachEventListeners;
+    private attachFormListeners;
+    private updateConditionParameter;
+    private updateConditionOperator;
+    private showAddConditionDialog;
+    private addCondition;
+    private getDefaultParameters;
+    private removeCondition;
+    private saveCurrentRule;
+    private deleteCurrentRule;
+    private validateCurrentRule;
+    private checkForConflicts;
+    updateWheels(wheels: Wheel[]): void;
+}
+//# sourceMappingURL=RuleEditor.d.ts.map
